@@ -5,7 +5,7 @@
 *28.02.2023 - 12.05.2024* (DD.MM.YYYY)\
 Development state: **Unsupported**🔴
 
-Because of this situation, **issues and pull requests are not accepted anymore**
+**Issues and pull requests are not accepted anymore**
 
 ## Features:
 - **Portable Mode**: The shell operates in Portable mode, meaning it can be used without installation.
